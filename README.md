@@ -17,9 +17,8 @@ Its speed can also be adjusted by using a potentiometer.
 3. Flip the switch and check it out in action
 4. adjust the potentiometer for speed
 
-Demo Video: 
-
 Wiring Diagram
+
 <img width="448" height="246" alt="image" src="https://github.com/user-attachments/assets/c218af3a-b502-4d5e-a2f1-3b6cca39c4ee" />
 
 Documentations
