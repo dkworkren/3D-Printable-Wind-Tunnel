@@ -1,6 +1,4 @@
-# 3D-Printable-Wind-Tunnel
-A simple 3D printable wind tunnel that can be printed in a Bambu A1 Printer
-<img width="1600" height="1200" alt="HC SKETCH (44)" src="https://github.com/user-attachments/assets/558a1e67-8834-47b1-9d43-620c5f119d1d" />
+<img width="1600" height="1200" alt="HC SKETCH (45)" src="https://github.com/user-attachments/assets/103e2b97-fecc-4825-9368-b724f1c337d5" />
 
 # Background
 but they cost a lot (around $100 USD) and they mostly ship for the United States. Me being from Indonesia, I can't really buy those kinds of things because it will cost a LOT ($100 USD can feed someone for a whole month). Not to mention the difficulty of International shipping laws that I have to obey to get my item. I decided to try and make on myself and this Github repo is about that miniature wind tunnel that I've always wanted as a kid.
@@ -18,11 +16,12 @@ Its speed can also be adjusted by using a potentiometer.
 4. adjust the potentiometer for speed
 
 Wiring Diagram
-
-<img width="448" height="246" alt="image" src="https://github.com/user-attachments/assets/c218af3a-b502-4d5e-a2f1-3b6cca39c4ee" />
+<img width="616" height="237" alt="image" src="https://github.com/user-attachments/assets/d5318d81-7ee4-4ae3-9abd-151f5aa770d2" />
 
 Documentations
-
+<img width="1273" height="489" alt="Wind Tunnel 8x8 (3)" src="https://github.com/user-attachments/assets/c46b03b2-f344-4fc8-945a-8143b713a7c9" />
+<img width="1273" height="489" alt="Wind Tunnel 8x8 (4)" src="https://github.com/user-attachments/assets/43032758-dd61-4e31-90f3-c76b04983e7d" />
+<img width="1273" height="489" alt="Wind Tunnel 8x8 (5)" src="https://github.com/user-attachments/assets/ffcf1c09-20f7-46df-9f84-224653377b06" />
 
 
 
